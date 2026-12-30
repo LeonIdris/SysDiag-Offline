@@ -18,9 +18,16 @@
 
 启动器临时展开原版文件，使用 Windows 筛选平台限制该进程直接进行 IPv4 和 IPv6 通信，并限制子进程。建立限制失败时会停止启动。原版网络代码仍保留，限制不覆盖其他系统服务代发的请求。未安装火绒服务或驱动。
 
-一次只运行一个火绒工具。若检测到已有火绒配置，启动器会停止，请勿删除原有配置。正常退出会清理临时程序、临时注册表路径和网络限制。本机设置或记录可能保存在 %ProgramData%\LocalUtilityData\SysDiag 下。请勿分享这个目录。
 
-## 核对 v1.0.0
+## 多开与升级
+
+不同工具现在可以同时打开，同一工具仍限一个窗口。请先退出旧版，把需要同时使用的工具更新至 v1.1.0。文件粉碎 v1.0.0 可继续使用。
+
+已在本机验证七个窗口同时响应、启动项管理关闭后重开，以及全部正常退出后的清理。请正常关闭窗口，最后退出的工具会清理共享临时目录和注册表路径。检测到不兼容的火绒配置时会停止启动，请保留原配置。
+
+设置和记录可能保存在 %ProgramData%\LocalUtilityData\Shared-v11，旧版设置不会自动迁移。
+
+## 核对 v1.1.0
 
 在下载目录用 PowerShell 执行以下命令。
 
@@ -28,7 +35,7 @@
 
 预期 SHA-256 为
 
-    F3D15E413AC4A5BECD500A86EB688180BCAC1D14F8B08338022AEDF62F5F3AF2
+    0E4C565A2ADE0ED79079FB55DF04004AE6DB7B4CD959FCDC6E74C3A5967F15A2
 
 [版本记录](https://github.com/LeonIdris/SysDiag-Offline/releases/latest) · [反馈问题](https://github.com/LeonIdris/SysDiag-Offline/issues)
 
