@@ -1,5 +1,9 @@
 # 系统修复 · 离线启动器
 
+> **推荐使用 [火绒工具箱](https://github.com/LeonIdris/Huorong-Toolbox)**。如果你常用多款工具，下载一个 EXE 就能打开七款工具和修改 HOSTS 入口，还能同时运行不同工具。[直接下载工具箱（Windows x64，约 70.5 MB）](https://github.com/LeonIdris/Huorong-Toolbox/releases/latest/download/Huorong-Toolbox.exe) · [校验文件](https://github.com/LeonIdris/Huorong-Toolbox/releases/latest/download/SHA256.txt)
+>
+> 只需要本工具？下方仍提供独立版下载。
+
 **[直接下载 SysDiag-Offline.exe（Windows x64，约 9.3 MB）](https://github.com/LeonIdris/SysDiag-Offline/releases/latest/download/SysDiag-Offline.exe)** · [校验文件](https://github.com/LeonIdris/SysDiag-Offline/releases/latest/download/SHA256.txt)
 
 基于火绒个人版 6.0.13.6 原版组件。只需下载 EXE，无需安装火绒或 Sandboxie，GitHub 自动生成的 Source code 压缩包中不含可执行程序。
